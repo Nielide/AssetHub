@@ -33,7 +33,7 @@
       "ticker": "NTDOY",
       "shares": 70,
       "cost": 12.74,
-      "price": 14.27
+      "price": 14.29
     },
     {
       "id": "1791426321023",
@@ -121,7 +121,7 @@
       "currency": "USD"
     }
   ],
-  "fxRate": 6.6709,
+  "fxRate": 6.675,
   "isDark": false,
   "theme": "light",
   "history": [
@@ -2302,6 +2302,15 @@
       "rate": 1.6600972465978077,
       "netFlow": -132,
       "value": 247206
+    },
+    {
+      "date": "2026-11-29",
+      "total": 247347,
+      "cost": 251919,
+      "pl": 9,
+      "rate": 0.003640688332807456,
+      "netFlow": 132,
+      "value": 247347
     }
   ],
   "drawdown": [
@@ -2394,5 +2403,5 @@
     }
   ],
   "hkdFx": 0.93,
-  "lastSavedAt": 1795836005628
+  "lastSavedAt": 1795918244845
 }
