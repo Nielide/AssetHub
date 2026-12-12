@@ -5,70 +5,70 @@
       "ticker": "VOO",
       "shares": 13.143,
       "cost": 637.99,
-      "price": 646.73
+      "price": 648.43
     },
     {
       "id": "2",
       "ticker": "QQQM",
       "shares": 34.754157,
       "cost": 254.07,
-      "price": 260.51
+      "price": 263.72
     },
     {
       "id": "3",
       "ticker": "META",
       "shares": 5.0008,
       "cost": 711.97,
-      "price": 649.34
+      "price": 687.34
     },
     {
       "id": "1790211577453",
       "ticker": "GOOGL",
       "shares": 1,
       "cost": 339.56,
-      "price": 271.98
+      "price": 268.85
     },
     {
       "id": "1778077914573",
       "ticker": "NTDOY",
       "shares": 70,
       "cost": 12.74,
-      "price": 13.79
+      "price": 13.48
     },
     {
       "id": "1791426321023",
       "ticker": "NKE",
       "shares": 10,
       "cost": 35.83,
-      "price": 34.09
+      "price": 34.16
     },
     {
       "id": "1791426329279",
       "ticker": "UBER",
       "shares": 5,
       "cost": 68.88,
-      "price": 60.55
+      "price": 60.37
     },
     {
       "id": "1791426358686",
       "ticker": "IBIT",
       "shares": 15,
       "cost": 47.51,
-      "price": 26.755
+      "price": 26.28
     },
     {
       "id": "1792374082109",
       "ticker": "NFLX",
       "shares": 8,
       "cost": 70.43,
-      "price": 59.99
+      "price": 61.89
     },
     {
       "id": "1792374112219",
       "ticker": "SKHY",
       "shares": 5,
       "cost": 141.79,
-      "price": 124.62
+      "price": 128.85
     }
   ],
   "cn": [
@@ -121,7 +121,7 @@
       "currency": "USD"
     }
   ],
-  "fxRate": 6.6882,
+  "fxRate": 6.692,
   "isDark": false,
   "theme": "light",
   "history": [
@@ -2410,6 +2410,15 @@
       "rate": -1.9775445723313023,
       "netFlow": 84,
       "value": 243313
+    },
+    {
+      "date": "2026-12-12",
+      "total": 245653,
+      "cost": 252463,
+      "pl": 2219,
+      "rate": 0.9119940159383182,
+      "netFlow": 121,
+      "value": 245653
     }
   ],
   "drawdown": [
@@ -2417,7 +2426,7 @@
       "id": "d1773504802357",
       "symbol": "QQQM",
       "high": 306.87,
-      "current": 260.51,
+      "current": 263.72,
       "distance": 1.4437709779385326,
       "progressPct": 71.12458044122934,
       "nextDrop": 15
@@ -2426,7 +2435,7 @@
       "id": "d1773504801045",
       "symbol": "VOO",
       "high": 714.95,
-      "current": 646.73,
+      "current": 648.43,
       "distance": 2.718371914119861,
       "progressPct": 45.63256171760278,
       "nextDrop": 10
@@ -2435,61 +2444,61 @@
       "id": "d1773504819492",
       "symbol": "META",
       "high": 787.42,
-      "current": 649.34
+      "current": 687.34
     },
     {
       "id": "d1784787569387",
       "symbol": "MSFT",
       "high": 538.66,
-      "current": 441.6
+      "current": 439.91
     },
     {
       "id": "d1784787695196",
       "symbol": "GOOGL",
       "high": 402.38,
-      "current": 271.98
+      "current": 268.85
     },
     {
       "id": "d1784787569899",
       "symbol": "AMZN",
       "high": 274.99,
-      "current": 249.89
+      "current": 252.39
     },
     {
       "id": "d1784787740051",
       "symbol": "NVDA",
       "high": 235.47,
-      "current": 125.57
+      "current": 127.53
     },
     {
       "id": "d1784787571107",
       "symbol": "V",
       "high": 370.38,
-      "current": 430.51
+      "current": 429.4
     },
     {
       "id": "d1784787570163",
       "symbol": "BRK.B",
       "high": 539.8,
-      "current": 563.55
+      "current": 560.72
     },
     {
       "id": "d1790038981487",
       "symbol": "SPCX",
       "high": 201.8,
-      "current": 139.22
+      "current": 144.76
     },
     {
       "id": "d1790039232956",
       "symbol": "AAPL",
       "high": 338.98,
-      "current": 341.43
+      "current": 338.65
     },
     {
       "id": "d1790039249603",
       "symbol": "TSLA",
       "high": 481.2,
-      "current": 347.87
+      "current": 349.17
     }
   ],
   "sgov": [
@@ -2498,9 +2507,9 @@
       "ticker": "SGOV",
       "shares": 73,
       "cost": 100.48,
-      "price": 100.5
+      "price": 100.55
     }
   ],
   "hkdFx": 0.93,
-  "lastSavedAt": 1796986559220
+  "lastSavedAt": 1797073896231
 }
