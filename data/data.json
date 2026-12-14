@@ -77,28 +77,28 @@
       "ticker": "SH518880",
       "shares": 1800,
       "cost": 10.275,
-      "price": 7.473
+      "price": 7.574
     },
     {
       "id": "1772715468763",
       "ticker": "SZ159930",
       "shares": 2100,
       "cost": 1.63,
-      "price": 1.675
+      "price": 1.685
     },
     {
       "id": "1772520779722",
       "ticker": "SH588000",
       "shares": 1400,
       "cost": 1.476,
-      "price": 1.427
+      "price": 1.411
     },
     {
       "id": "5",
       "ticker": "SH513050",
       "shares": 1600,
       "cost": 1.262,
-      "price": 0.874
+      "price": 0.889
     }
   ],
   "cash": [
@@ -121,7 +121,7 @@
       "currency": "USD"
     }
   ],
-  "fxRate": 6.6956,
+  "fxRate": 6.688,
   "isDark": false,
   "theme": "light",
   "history": [
@@ -2428,6 +2428,15 @@
       "rate": -0.0004070782770819,
       "netFlow": 116,
       "value": 245768
+    },
+    {
+      "date": "2026-12-14",
+      "total": 245730,
+      "cost": 252335,
+      "pl": 206,
+      "rate": 0.08381888610396797,
+      "netFlow": -244,
+      "value": 245730
     }
   ],
   "drawdown": [
@@ -2520,5 +2529,5 @@
     }
   ],
   "hkdFx": 0.93,
-  "lastSavedAt": 1797152875565
+  "lastSavedAt": 1797240714062
 }
