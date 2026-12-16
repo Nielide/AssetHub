@@ -5,70 +5,70 @@
       "ticker": "VOO",
       "shares": 13.143,
       "cost": 637.99,
-      "price": 639.81
+      "price": 633.02
     },
     {
       "id": "2",
       "ticker": "QQQM",
       "shares": 34.754157,
       "cost": 254.07,
-      "price": 260.98
+      "price": 257.95
     },
     {
       "id": "3",
       "ticker": "META",
       "shares": 5.0008,
       "cost": 711.97,
-      "price": 669.75
+      "price": 657.72
     },
     {
       "id": "1790211577453",
       "ticker": "GOOGL",
       "shares": 1,
       "cost": 339.56,
-      "price": 266.79
+      "price": 262.57
     },
     {
       "id": "1778077914573",
       "ticker": "NTDOY",
       "shares": 70,
       "cost": 12.74,
-      "price": 13.21
+      "price": 12.78
     },
     {
       "id": "1791426321023",
       "ticker": "NKE",
       "shares": 10,
       "cost": 35.83,
-      "price": 34.15
+      "price": 33.8
     },
     {
       "id": "1791426329279",
       "ticker": "UBER",
       "shares": 5,
       "cost": 68.88,
-      "price": 58.75
+      "price": 57.61
     },
     {
       "id": "1791426358686",
       "ticker": "IBIT",
       "shares": 15,
       "cost": 47.51,
-      "price": 25.46
+      "price": 25.67
     },
     {
       "id": "1792374082109",
       "ticker": "NFLX",
       "shares": 8,
       "cost": 70.43,
-      "price": 58.11
+      "price": 58.57
     },
     {
       "id": "1792374112219",
       "ticker": "SKHY",
       "shares": 5,
       "cost": 141.79,
-      "price": 121.92
+      "price": 117.46
     }
   ],
   "cn": [
@@ -77,28 +77,28 @@
       "ticker": "SH518880",
       "shares": 1800,
       "cost": 10.275,
-      "price": 7.563
+      "price": 7.546
     },
     {
       "id": "1772715468763",
       "ticker": "SZ159930",
       "shares": 2100,
       "cost": 1.63,
-      "price": 1.69
+      "price": 1.708
     },
     {
       "id": "1772520779722",
       "ticker": "SH588000",
       "shares": 1400,
       "cost": 1.476,
-      "price": 1.42
+      "price": 1.419
     },
     {
       "id": "5",
       "ticker": "SH513050",
       "shares": 1600,
       "cost": 1.262,
-      "price": 0.875
+      "price": 0.865
     }
   ],
   "cash": [
@@ -121,7 +121,7 @@
       "currency": "USD"
     }
   ],
-  "fxRate": 6.7017,
+  "fxRate": 6.7073,
   "isDark": false,
   "theme": "light",
   "history": [
@@ -2446,6 +2446,15 @@
       "rate": -1.1052781508159362,
       "netFlow": 439,
       "value": 243453
+    },
+    {
+      "date": "2026-12-16",
+      "total": 241519,
+      "cost": 252953,
+      "pl": -2113,
+      "rate": -0.8679293333826242,
+      "netFlow": 179,
+      "value": 241519
     }
   ],
   "drawdown": [
@@ -2453,7 +2462,7 @@
       "id": "d1773504802357",
       "symbol": "QQQM",
       "high": 306.87,
-      "current": 260.98,
+      "current": 257.95,
       "distance": 0.9386710985107776,
       "progressPct": 81.22657802978445,
       "nextDrop": 15
@@ -2462,7 +2471,7 @@
       "id": "d1773504801045",
       "symbol": "VOO",
       "high": 714.95,
-      "current": 639.81,
+      "current": 633.02,
       "distance": 0.695852856843123,
       "progressPct": 86.08294286313753,
       "nextDrop": 10
@@ -2471,61 +2480,61 @@
       "id": "d1773504819492",
       "symbol": "META",
       "high": 787.42,
-      "current": 669.75
+      "current": 657.72
     },
     {
       "id": "d1784787569387",
       "symbol": "MSFT",
       "high": 538.66,
-      "current": 431.04
+      "current": 422.28
     },
     {
       "id": "d1784787695196",
       "symbol": "GOOGL",
       "high": 402.38,
-      "current": 266.79
+      "current": 262.57
     },
     {
       "id": "d1784787569899",
       "symbol": "AMZN",
       "high": 274.99,
-      "current": 255.59
+      "current": 250.87
     },
     {
       "id": "d1784787740051",
       "symbol": "NVDA",
       "high": 235.47,
-      "current": 121.18
+      "current": 119.22
     },
     {
       "id": "d1784787571107",
       "symbol": "V",
       "high": 370.38,
-      "current": 423.69
+      "current": 417.06
     },
     {
       "id": "d1784787570163",
       "symbol": "BRK.B",
       "high": 539.8,
-      "current": 555.5
+      "current": 554.25
     },
     {
       "id": "d1790038981487",
       "symbol": "SPCX",
       "high": 201.8,
-      "current": 148.71
+      "current": 149.25
     },
     {
       "id": "d1790039232956",
       "symbol": "AAPL",
       "high": 338.98,
-      "current": 329.52
+      "current": 327.68
     },
     {
       "id": "d1790039249603",
       "symbol": "TSLA",
       "high": 481.2,
-      "current": 371.3
+      "current": 366.18
     }
   ],
   "sgov": [
@@ -2534,9 +2543,9 @@
       "ticker": "SGOV",
       "shares": 73,
       "cost": 100.48,
-      "price": 100.56
+      "price": 100.57
     }
   ],
   "hkdFx": 0.93,
-  "lastSavedAt": 1797348410183
+  "lastSavedAt": 1797413440809
 }
