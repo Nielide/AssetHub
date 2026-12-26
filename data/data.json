@@ -33,7 +33,7 @@
       "ticker": "NTDOY",
       "shares": 70,
       "cost": 12.74,
-      "price": 14.3
+      "price": 14.35
     },
     {
       "id": "1791426321023",
@@ -77,28 +77,28 @@
       "ticker": "SH518880",
       "shares": 1800,
       "cost": 10.275,
-      "price": 7.45
+      "price": 7.407
     },
     {
       "id": "1772715468763",
       "ticker": "SZ159930",
       "shares": 2100,
       "cost": 1.63,
-      "price": 1.725
+      "price": 1.722
     },
     {
       "id": "1772520779722",
       "ticker": "SH588000",
       "shares": 1400,
       "cost": 1.476,
-      "price": 1.331
+      "price": 1.309
     },
     {
       "id": "5",
       "ticker": "SH513050",
       "shares": 1600,
       "cost": 1.262,
-      "price": 0.891
+      "price": 0.886
     }
   ],
   "cash": [
@@ -121,7 +121,7 @@
       "currency": "USD"
     }
   ],
-  "fxRate": 6.6887,
+  "fxRate": 6.6886,
   "isDark": false,
   "theme": "light",
   "history": [
@@ -2536,6 +2536,15 @@
       "rate": 0.5245333543356698,
       "netFlow": -727,
       "value": 254545
+    },
+    {
+      "date": "2026-12-26",
+      "total": 254442,
+      "cost": 252354,
+      "pl": -99,
+      "rate": -0.038892926594511774,
+      "netFlow": -4,
+      "value": 254442
     }
   ],
   "drawdown": [
@@ -2628,5 +2637,5 @@
     }
   ],
   "hkdFx": 0.93,
-  "lastSavedAt": 1798161823119
+  "lastSavedAt": 1798247745954
 }
