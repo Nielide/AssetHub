@@ -121,7 +121,7 @@
       "currency": "USD"
     }
   ],
-  "fxRate": 6.6886,
+  "fxRate": 6.6903,
   "isDark": false,
   "theme": "light",
   "history": [
@@ -2545,6 +2545,15 @@
       "rate": -0.038892926594511774,
       "netFlow": -4,
       "value": 254442
+    },
+    {
+      "date": "2026-12-27",
+      "total": 254499,
+      "cost": 252409,
+      "pl": 2,
+      "rate": 0.0007860337522893233,
+      "netFlow": 55,
+      "value": 254499
     }
   ],
   "drawdown": [
@@ -2637,5 +2646,5 @@
     }
   ],
   "hkdFx": 0.93,
-  "lastSavedAt": 1798247745954
+  "lastSavedAt": 1798332793573
 }
